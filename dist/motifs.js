@@ -1,4 +1,4 @@
-/* obi1.dev design system v1.1.0 — generated from src/tokens.json. Do not edit. */
+/* obi1.dev design system v1.2.0 — generated from src/tokens.json. Do not edit. */
 // path data on a 1280×720 canvas. yatsugatake: ridge / contour-1 / contour-2 / shape / snow, tateshina: shape / shade / snow / ridge
 export const motifs = {
 	"viewBox": "0 0 1280 720",

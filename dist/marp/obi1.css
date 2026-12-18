@@ -11,7 +11,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
 
 :root {
-	/* tokens — generated from src/tokens.json (v1.1.0). Edit the design system, not this block. */
+	/* tokens — generated from src/tokens.json (v1.2.0). Edit the design system, not this block. */
 	--paper: #ffffff;
 	--surface: #f5f6f6;
 	--ink: #222322;
@@ -182,6 +182,19 @@ section.split .columns > div { padding-right: 48px; }
 section.split .columns > div + div { padding: 0 0 0 48px; border-left: 1px solid var(--line); }
 /* 一言のまとめ（中央揃え） */
 section.center { justify-content: center; align-items: center; text-align: center; }
+/* 中身 1 つを板の真ん中に大きく（見出しは左上のまま）。split と重ねて split focus も可 */
+section.focus { padding-top: 150px; justify-content: center; align-items: center; text-align: center; }
+section.focus > h2 { position: absolute; top: 72px; left: 84px; right: 84px; margin: 0; text-align: left; }
+section.focus > :not(h2) { margin-top: 0; margin-bottom: 0; }
+section.focus > * + * { margin-top: 24px; }
+section.focus .flow { gap: 28px; }
+section.focus .flow .box { min-width: 220px; padding: 28px 36px; font-size: 28px; }
+section.focus .flow .arrow { font-size: 36px; }
+section.focus > :is(ul, ol) { text-align: left; font-size: 36px; }
+section.focus > :is(ul, ol) li { margin: 12px 0; }
+section.focus img { max-width: 100%; max-height: 420px; }
+section.focus.split .columns { flex: 0 0 auto; width: 100%; }
+section.focus.split .columns p { font-size: 36px; }
 
 /* ==== 冬空の全面スライド ==== */
 section:is(.title, .chapter, .keyword, .quote, .end) { background-color: var(--accent); color: var(--paper); }
