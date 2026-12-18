@@ -1,4 +1,4 @@
-/* obi1.dev design system v1.1.0 — generated from src/tokens.json. Do not edit. */
+/* obi1.dev design system v1.2.0 — generated from src/tokens.json. Do not edit. */
 export declare const motifs: {
 	readonly viewBox: string;
 	readonly width: number;

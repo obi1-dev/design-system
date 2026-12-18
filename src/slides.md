@@ -37,6 +37,7 @@ npx @marp-team/marp-cli --html --theme-set obi1.css template.md --pdf --allow-lo
 | `term` | 白い板 | 用語。等幅の大きな英字（h1）と読み、太字の定義、箇条書き |
 | `split` | 白い板 | 2 カラム。`<div class="columns">` の間に縦罫線 |
 | `center` | 白い板 | 一言のまとめ（中央揃え） |
+| `focus` | 白い板 | 本文の中身 1 つ（図・箇条書き・画像・2 カラム）を板の真ん中に大きく置く。見出しは左上のまま。2 カラムは `split focus` |
 | `quote` | 冬空 | 引用。白い左罫線、出典は等幅 |
 | `keyword` | 冬空 | キーワード 1 語を中央に大きく |
 | `end` | 冬空 | 締め。左にアバター・名前・リンク、右に蓼科山 |
