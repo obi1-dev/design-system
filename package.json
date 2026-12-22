@@ -1,6 +1,6 @@
 {
 	"name": "@obi1-dev/design-system",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"description": "obi1 デザインシステム（冬空と稜線）のトークン・Tailwind テーマ・Marp テーマ・山のモチーフ",
 	"type": "module",
 	"private": true,

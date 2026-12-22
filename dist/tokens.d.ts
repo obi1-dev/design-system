@@ -1,7 +1,7 @@
-/* obi1.dev design system v1.1.0 — generated from src/tokens.json. Do not edit. */
+/* obi1.dev design system v1.2.0 — generated from src/tokens.json. Do not edit. */
 export declare const tokens: {
 	readonly "name": "obi1.dev",
-	readonly "version": "1.1.0",
+	readonly "version": "1.2.0",
 	readonly "color": {
 		readonly "paper": "#ffffff",
 		readonly "surface": "#f5f6f6",
